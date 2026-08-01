@@ -4,12 +4,12 @@ import Footer from "./components/layout/Footer";
 
 function App() {
   return (
-    <>
+    <div className="page-layout">
       <MainHeader />
       <ItemList />
       <Footer />
-    </>
+    </div>
   );
 }
 
-export default App
+export default App;

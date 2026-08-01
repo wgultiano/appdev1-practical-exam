@@ -1,7 +1,8 @@
-import { GAME_NAME, CREATOR } from "../../constants/gameItems";
+import "./Header.css"
+import { GAME_NAME, CREATOR } from "../../constants/gameItems"
 
 function getGreeting() {
-  return "Welcome to Greed Island!";
+  return "Welcome to Greed Island!"
 }
 
 function Header() {
@@ -14,8 +15,8 @@ function Header() {
   const isHunter = true;
 
   return (
-    <header>
-      <h1>Hunter x Hunter</h1>
+    <header className="header">
+      <h1 className="highlight">Hunter x Hunter</h1>
 
       <p>{GAME_NAME}</p>
 
